@@ -1,0 +1,517 @@
+﻿Study ID,Item,Topic,Human_Blind_Rating,Assisted_CLAIM_Rating,Assisted_Locator
+SCOPUS-227,5,Temporal design,Not reported,Yes,p. 22
+SCOPUS-227,7,Data sources,Partial,Yes,"pp. 7, 12, 22"
+SCOPUS-227,9,Preprocessing,Yes,Partial,pp. 7–8
+SCOPUS-227,22,Model architecture,Unclear,Yes,"pp. 7, 9–11, 20, 22"
+SCOPUS-227,23,Software and versions,Yes,Partial,pp. 12–14
+SCOPUS-227,26,Final model selection,Not reported,Partial,"pp. 14, 16, 20–21"
+SCOPUS-227,30,Robustness or sensitivity,Not reported,Partial,"pp. 13–14, 16, 20, 22"
+SCOPUS-227,39,Error analysis,Partial,Yes,pp. 20–22
+SCOPUS-229,8,Case selection,Not reported,Partial,"pp. 4, 6"
+SCOPUS-229,13,Image acquisition,Not reported,Partial,p. 6
+SCOPUS-229,27,Model combination (conditional),Not applicable,Partial,"pp. 1, 4, 6"
+SCOPUS-229,30,Robustness or sensitivity,Not reported,Partial,pp. 6–7
+SCOPUS-229,38,Diagnostic accuracy and precision,Not reported,Partial,"pp. 1, 6–8"
+SCOPUS-229,43,Resource availability statement,Not reported,Partial,"pp. 4, 6"
+SCOPUS-261,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-261,24,Initialization,Yes,Partial,"pp. 7, 16–21"
+SCOPUS-261,26,Final model selection,Partial,Not reported,N/A
+SCOPUS-261,30,Robustness or sensitivity,Not reported,Partial,p. 31
+SCOPUS-261,40,Limitations,Yes,Partial,p. 35
+SCOPUS-261,43,Resource availability statement,Yes,Partial,p. 36
+SCOPUS-266,14,Reference standard definition,Partial,Yes,"p. 3, pp. 7–8"
+SCOPUS-266,15,Reference standard rationale,Not reported,Partial,"pp. 3, 13"
+SCOPUS-266,16,Annotation source,Not reported,Partial,pp. 7–8
+SCOPUS-266,17,Test labeling,Not reported,Partial,pp. 7–8
+SCOPUS-266,22,Model architecture,Partial,Yes,pp. 5–7
+SCOPUS-266,28,Evaluation metrics,Partial,Yes,pp. 8–10
+SCOPUS-266,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 9–11
+SCOPUS-266,40,Limitations,Yes,Partial,p. 14
+SCOPUS-268,7,Data sources,Yes,Partial,pp. 2–3
+SCOPUS-268,8,Case selection,Yes,Partial,pp. 2–3
+SCOPUS-268,9,Preprocessing,Partial,Yes,p. 3
+SCOPUS-268,10,Selection of subsets,Partial,Yes,"pp. 3, 5–6"
+SCOPUS-268,11,De-identification,Partial,Not reported,N/A
+SCOPUS-268,12,Missing data,Not reported,Partial,pp. 5–6
+SCOPUS-268,15,Reference standard rationale,Not reported,Partial,"pp. 3, 8"
+SCOPUS-268,16,Annotation source,Yes,Partial,p. 3
+SCOPUS-268,18,Annotation variability,Not reported,Partial,"pp. 3, 8"
+SCOPUS-268,19,Partition assignment,Not reported,Partial,pp. 2–3
+SCOPUS-268,29,Significance and uncertainty,Yes,Partial,"pp. 3, 5–6"
+SCOPUS-268,30,Robustness or sensitivity,Yes,Partial,pp. 5–7
+SCOPUS-268,34,Trial registration (conditional),Not reported,Not applicable,N/A
+SCOPUS-268,35,Case counts,Yes,Partial,"pp. 2, 5, 7"
+SCOPUS-268,36,Case characteristics,Yes,Partial,"pp. 3–4, 8"
+SCOPUS-268,42,Protocol/technical details,Yes,Partial,"pp. 3, 5, 7"
+SCOPUS-272,13,Image acquisition,Yes,Partial,p. 3
+SCOPUS-272,14,Reference standard definition,Partial,Yes,pp. 2–3
+SCOPUS-272,16,Annotation source,Not reported,Partial,p. 4
+SCOPUS-272,17,Test labeling,Not reported,Partial,p. 4
+SCOPUS-272,24,Initialization,Yes,Partial,p. 3
+SCOPUS-272,38,Diagnostic accuracy and precision,Not reported,Partial,p. 4
+SCOPUS-272,41,Clinical implications,Not reported,Partial,"pp. 2, 5"
+SCOPUS-272,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-275,7,Data sources,Partial,Yes,"pp. 6, 16"
+SCOPUS-275,14,Reference standard definition,Partial,Yes,"pp. 2, 6"
+SCOPUS-275,16,Annotation source,Not reported,Partial,p. 6
+SCOPUS-275,23,Software and versions,Yes,Not reported,N/A
+SCOPUS-275,30,Robustness or sensitivity,Not reported,Partial,pp. 10–11
+SCOPUS-275,41,Clinical implications,Partial,Yes,pp. 14–15
+SCOPUS-321,8,Case selection,Not reported,Partial,p. 4
+SCOPUS-321,24,Initialization,Yes,Partial,p. 4
+SCOPUS-321,25,Training and hyperparameters,Not reported,Partial,p. 5
+SCOPUS-321,26,Final model selection,Not reported,Partial,pp. 4–5
+SCOPUS-321,30,Robustness or sensitivity,Not reported,Partial,pp. 4–5
+SCOPUS-321,38,Diagnostic accuracy and precision,Not reported,Partial,p. 4
+SCOPUS-321,41,Clinical implications,Not reported,Partial,"pp. 1–2, 4"
+SCOPUS-325,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-325,7,Data sources,Partial,Yes,pp. 3–4
+SCOPUS-325,8,Case selection,Not reported,Partial,pp. 3–4
+SCOPUS-325,28,Evaluation metrics,Partial,Yes,pp. 7–9
+SCOPUS-325,30,Robustness or sensitivity,Not reported,Yes,pp. 6–9
+SCOPUS-325,31,Explainability (conditional),Not reported,Not applicable,N/A
+SCOPUS-325,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 7–9
+SCOPUS-325,42,Protocol/technical details,Not reported,Partial,pp. 3–6
+SCOPUS-347,26,Final model selection,Not reported,Partial,p. 8
+SCOPUS-347,30,Robustness or sensitivity,Not reported,Partial,"pp. 3, 8"
+SCOPUS-347,32,Internal evaluation,Partial,Not reported,N/A
+SCOPUS-347,38,Diagnostic accuracy and precision,Not reported,Partial,p. 8
+SCOPUS-347,41,Clinical implications,Not reported,Partial,p. 8
+SCOPUS-359,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-359,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-359,14,Reference standard definition,Partial,Yes,"pp. 2, 14"
+SCOPUS-359,26,Final model selection,Not reported,Partial,"pp. 8, 17"
+SCOPUS-359,28,Evaluation metrics,Partial,Yes,pp. 16–17
+SCOPUS-359,31,Explainability (conditional),Partial,Not applicable,N/A
+SCOPUS-359,40,Limitations,Not reported,Partial,pp. 15–16
+SCOPUS-359,41,Clinical implications,Not reported,Partial,"pp. 1, 18"
+SCOPUS-402,14,Reference standard definition,Partial,Yes,p. 3
+SCOPUS-402,17,Test labeling,Not reported,Partial,"pp. 3, 6"
+SCOPUS-402,19,Partition assignment,Not reported,Partial,p. 6
+SCOPUS-402,26,Final model selection,Not reported,Partial,p. 6
+SCOPUS-409,7,Data sources,Yes,Partial,p. 10
+SCOPUS-409,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-409,19,Partition assignment,Unclear,Partial,pp. 9–10
+SCOPUS-409,20,Independence unit,Partial,Not reported,p. 10
+SCOPUS-409,30,Robustness or sensitivity,Not reported,Partial,pp. 11–12
+SCOPUS-409,43,Resource availability statement,Partial,Not reported,p. 19
+SCOPUS-414,4,Objectives,Yes,Partial,p. 2
+SCOPUS-414,8,Case selection,Not reported,Partial,"pp. 4–6, 9–10"
+SCOPUS-414,14,Reference standard definition,Partial,Yes,pp. 4–6
+SCOPUS-414,15,Reference standard rationale,Not reported,Partial,p. 4
+SCOPUS-414,22,Model architecture,Yes,Partial,"pp. 4, 7–9"
+SCOPUS-414,24,Initialization,Yes,Partial,"pp. 4, 8"
+SCOPUS-414,30,Robustness or sensitivity,Not reported,Partial,pp. 10–13
+SCOPUS-414,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 10–13
+SCOPUS-414,43,Resource availability statement,Partial,Not reported,"pp. 5, 15"
+SCOPUS-429,4,Objectives,Yes,Partial,"pp. 3, 6"
+SCOPUS-429,6,Study goal,Yes,Partial,"pp. 1, 3, 6"
+SCOPUS-429,8,Case selection,Not reported,Partial,p. 8
+SCOPUS-429,13,Image acquisition,Not reported,Partial,p. 6
+SCOPUS-429,20,Independence unit,Not reported,Partial,p. 8
+SCOPUS-429,24,Initialization,Yes,Partial,pp. 6–7
+SCOPUS-429,26,Final model selection,Not reported,Partial,pp. 8–9
+SCOPUS-429,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 9–10
+SCOPUS-429,41,Clinical implications,Not reported,Partial,p. 11
+SCOPUS-429,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-432,7,Data sources,Partial,Yes,p. 5
+SCOPUS-432,13,Image acquisition,Not reported,Partial,p. 5
+SCOPUS-432,14,Reference standard definition,Partial,Yes,pp. 3–4
+SCOPUS-432,15,Reference standard rationale,Not reported,Partial,"pp. 3–4, 9"
+SCOPUS-432,19,Partition assignment,Partial,Yes,p. 5
+SCOPUS-432,24,Initialization,Yes,Partial,p. 4
+SCOPUS-432,26,Final model selection,Not reported,Partial,p. 5
+SCOPUS-432,28,Evaluation metrics,Partial,Yes,"pp. 5–7, 9"
+SCOPUS-432,37,Performance and uncertainty,Partial,Unclear,"pp. 1–2, 6, 9"
+SCOPUS-432,40,Limitations,Yes,Partial,"pp. 6, 9"
+SCOPUS-435,7,Data sources,Partial,Yes,"pp. 4, 6"
+SCOPUS-435,8,Case selection,Not reported,Partial,p. 4
+SCOPUS-435,15,Reference standard rationale,Not reported,Partial,p. 4
+SCOPUS-435,17,Test labeling,Not reported,Partial,"pp. 4, 12"
+SCOPUS-435,23,Software and versions,Partial,Yes,p. 11
+SCOPUS-435,24,Initialization,Yes,Partial,p. 7
+SCOPUS-435,26,Final model selection,Not reported,Partial,pp. 12–13
+SCOPUS-435,27,Model combination (conditional),Yes,Partial,pp. 10–11
+SCOPUS-435,30,Robustness or sensitivity,Not reported,Partial,pp. 12–14
+SCOPUS-435,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 13–15
+SCOPUS-455,7,Data sources,Yes,Partial,pp. 1–2
+SCOPUS-455,11,De-identification,Partial,Not reported,N/A
+SCOPUS-455,13,Image acquisition,Yes,Partial,"pp. 2, 5"
+SCOPUS-455,14,Reference standard definition,Yes,Partial,"pp. 2–3, 6"
+SCOPUS-455,15,Reference standard rationale,Not reported,Yes,pp. 5–6
+SCOPUS-455,16,Annotation source,Yes,Partial,"pp. 3, 7"
+SCOPUS-455,17,Test labeling,Yes,Partial,p. 3
+SCOPUS-455,18,Annotation variability,Yes,Partial,pp. 4–5
+SCOPUS-455,19,Partition assignment,Not reported,Partial,"pp. 1–2, 4"
+SCOPUS-455,26,Final model selection,Not reported,Partial,p. 3
+SCOPUS-455,29,Significance and uncertainty,Yes,Partial,"pp. 3, 5–6"
+SCOPUS-455,34,Trial registration (conditional),Not reported,Not applicable,N/A
+SCOPUS-455,37,Performance and uncertainty,Partial,Unclear,"pp. 1, 5–6"
+SCOPUS-455,39,Error analysis,Not reported,Partial,pp. 5–6
+SCOPUS-455,40,Limitations,Yes,Partial,p. 6
+SCOPUS-457,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-457,11,De-identification,Not reported,Partial,p. 21
+SCOPUS-457,14,Reference standard definition,Not reported,Partial,pp. 13–15
+SCOPUS-457,22,Model architecture,Unclear,Partial,pp. 12–14
+SCOPUS-457,26,Final model selection,Not reported,Partial,p. 14
+SCOPUS-457,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 18–20
+SCOPUS-457,41,Clinical implications,Not reported,Partial,pp. 1–2
+SCOPUS-457,43,Resource availability statement,Partial,Not reported,p. 20
+SCOPUS-472,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-472,19,Partition assignment,Not reported,Partial,"pp. 1, 5, 19"
+SCOPUS-472,21,Test sample size,Not reported,Partial,p. 19
+SCOPUS-472,22,Model architecture,Unclear,Yes,pp. 6–13
+SCOPUS-472,24,Initialization,Partial,Yes,p. 9
+SCOPUS-472,27,Model combination (conditional),Yes,Not applicable,N/A
+SCOPUS-472,28,Evaluation metrics,Partial,Yes,pp. 21–27
+SCOPUS-472,30,Robustness or sensitivity,Not reported,Partial,pp. 22–25
+SCOPUS-472,43,Resource availability statement,Yes,Partial,p. 28
+SCOPUS-472,44,Funding and role,Not reported,Partial,p. 28
+SCOPUS-477,6,Study goal,Yes,Partial,"pp. 1–2, 13"
+SCOPUS-477,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-477,14,Reference standard definition,Partial,Not reported,N/A
+SCOPUS-477,27,Model combination (conditional),Yes,Partial,pp. 4–5
+SCOPUS-477,28,Evaluation metrics,Yes,Partial,pp. 8–12
+SCOPUS-477,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-482,9,Preprocessing,Yes,Partial,pp. 3–4
+SCOPUS-482,13,Image acquisition,Partial,Not reported,N/A
+SCOPUS-482,21,Test sample size,Partial,Not reported,N/A
+SCOPUS-482,22,Model architecture,Yes,Partial,"pp. 5, 11"
+SCOPUS-482,28,Evaluation metrics,Yes,Partial,pp. 11–13
+SCOPUS-482,35,Case counts,Partial,Not reported,N/A
+SCOPUS-482,41,Clinical implications,Partial,Yes,pp. 13–14
+SCOPUS-489,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-489,7,Data sources,Yes,Partial,"pp. 4, 9, 12"
+SCOPUS-489,15,Reference standard rationale,Not reported,Partial,"pp. 2, 11"
+SCOPUS-489,16,Annotation source,Not reported,Partial,p. 4
+SCOPUS-489,17,Test labeling,Not reported,Partial,"pp. 4, 7–9"
+SCOPUS-489,22,Model architecture,Yes,Partial,"pp. 5–6, 12"
+SCOPUS-489,24,Initialization,Yes,Partial,"pp. 4–6, 11"
+SCOPUS-489,26,Final model selection,Partial,Yes,"pp. 5–7, 11"
+SCOPUS-489,27,Model combination (conditional),Not applicable,Yes,"pp. 5–6, 8"
+SCOPUS-489,28,Evaluation metrics,Yes,Partial,pp. 7–10
+SCOPUS-489,32,Internal evaluation,Yes,Partial,pp. 7–8
+SCOPUS-489,36,Case characteristics,Not reported,Partial,p. 4
+SCOPUS-489,44,Funding and role,Not reported,Partial,p. 12
+SCOPUS-492,21,Test sample size,Partial,Not reported,N/A
+SCOPUS-492,22,Model architecture,Partial,Unclear,"pp. 11, 26–28"
+SCOPUS-492,23,Software and versions,Yes,Partial,pp. 17–18
+SCOPUS-492,26,Final model selection,Partial,Not reported,N/A
+SCOPUS-492,28,Evaluation metrics,Yes,Partial,"pp. 1, 19–20"
+SCOPUS-499,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-499,16,Annotation source,Partial,Not reported,N/A
+SCOPUS-499,22,Model architecture,Yes,Partial,pp. 6–8
+SCOPUS-499,24,Initialization,Not reported,Partial,"pp. 3, 6"
+SCOPUS-499,27,Model combination (conditional),Yes,Partial,pp. 6–10
+SCOPUS-499,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 9–11
+SCOPUS-499,40,Limitations,Partial,Not reported,N/A
+SCOPUS-514,6,Study goal,Yes,Partial,pp. 1–2
+SCOPUS-514,9,Preprocessing,Yes,Partial,pp. 2–3
+SCOPUS-514,10,Selection of subsets,Yes,Not reported,N/A
+SCOPUS-514,22,Model architecture,Yes,Partial,p. 3
+SCOPUS-514,27,Model combination (conditional),Partial,Yes,pp. 2–3
+SCOPUS-514,31,Explainability (conditional),Partial,Not applicable,N/A
+SCOPUS-514,38,Diagnostic accuracy and precision,Not reported,Partial,"pp. 1, 5"
+SCOPUS-514,41,Clinical implications,Not reported,Partial,p. 5
+SCOPUS-532,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-532,8,Case selection,Yes,Partial,p. 4
+SCOPUS-532,9,Preprocessing,Yes,Partial,p. 5
+SCOPUS-532,10,Selection of subsets,Partial,Yes,p. 4
+SCOPUS-532,13,Image acquisition,Partial,Not reported,N/A
+SCOPUS-532,15,Reference standard rationale,Partial,Not reported,N/A
+SCOPUS-532,16,Annotation source,Yes,Partial,p. 4
+SCOPUS-532,17,Test labeling,Yes,Partial,p. 4
+SCOPUS-532,19,Partition assignment,Partial,Yes,"pp. 4, 6"
+SCOPUS-532,24,Initialization,Yes,Partial,p. 5
+SCOPUS-532,36,Case characteristics,Partial,Not reported,N/A
+SCOPUS-539,9,Preprocessing,Yes,Partial,"pp. 5, 8, 11"
+SCOPUS-539,10,Selection of subsets,Not reported,Partial,pp. 7–8
+SCOPUS-539,13,Image acquisition,Not reported,Partial,p. 7
+SCOPUS-539,14,Reference standard definition,Partial,Not reported,N/A
+SCOPUS-539,19,Partition assignment,Partial,Unclear,"pp. 8, 10–12, 14"
+SCOPUS-539,24,Initialization,Yes,Partial,p. 8
+SCOPUS-539,25,Training and hyperparameters,Yes,Partial,pp. 8–9
+SCOPUS-539,26,Final model selection,Partial,Not reported,N/A
+SCOPUS-539,27,Model combination (conditional),Not applicable,Unclear,"pp. 3, 10–13"
+SCOPUS-539,41,Clinical implications,Partial,Not reported,p. 14
+SCOPUS-546,8,Case selection,Not reported,Partial,p. 4
+SCOPUS-546,13,Image acquisition,Not reported,Partial,"pp. 4, 6"
+SCOPUS-546,22,Model architecture,Partial,Yes,"pp. 3–4, 6"
+SCOPUS-546,24,Initialization,Yes,Partial,"pp. 1, 3"
+SCOPUS-546,32,Internal evaluation,Yes,Partial,pp. 6–9
+SCOPUS-546,36,Case characteristics,Partial,Not reported,N/A
+SCOPUS-546,39,Error analysis,Partial,Yes,pp. 7–9
+SCOPUS-548,28,Evaluation metrics,Yes,Partial,pp. 14–19
+SCOPUS-548,33,External evaluation or justification,Partial,Not reported,N/A
+SCOPUS-548,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-550,9,Preprocessing,Yes,Partial,"pp. 12, 21"
+SCOPUS-550,12,Missing data,Not reported,Partial,p. 22
+SCOPUS-550,16,Annotation source,Not reported,Partial,"pp. 3, 22"
+SCOPUS-550,21,Test sample size,Partial,Not reported,N/A
+SCOPUS-550,23,Software and versions,Partial,Not reported,N/A
+SCOPUS-550,26,Final model selection,Partial,Not reported,N/A
+SCOPUS-550,27,Model combination (conditional),Yes,Partial,"pp. 1, 21"
+SCOPUS-550,28,Evaluation metrics,Yes,Partial,"pp. 15, 18, 22"
+SCOPUS-550,31,Explainability (conditional),Partial,Not applicable,N/A
+SCOPUS-550,33,External evaluation or justification,Partial,Not reported,N/A
+SCOPUS-550,35,Case counts,Partial,Not reported,N/A
+SCOPUS-552,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-552,9,Preprocessing,Yes,Partial,"pp. 2, 6, 8"
+SCOPUS-552,13,Image acquisition,Not reported,Partial,"pp. 11, 15"
+SCOPUS-552,14,Reference standard definition,Partial,Yes,"pp. 2, 6, 11"
+SCOPUS-552,16,Annotation source,Not reported,Partial,p. 6
+SCOPUS-552,22,Model architecture,Yes,Partial,pp. 6–10
+SCOPUS-552,28,Evaluation metrics,Yes,Partial,"pp. 8, 12–15"
+SCOPUS-552,29,Significance and uncertainty,Not reported,Partial,pp. 15–16
+SCOPUS-552,35,Case counts,Partial,Not reported,N/A
+SCOPUS-552,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 13–14
+SCOPUS-552,41,Clinical implications,Not reported,Partial,"pp. 1, 3, 15"
+SCOPUS-552,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-552,44,Funding and role,Partial,Yes,p. 16
+SCOPUS-577,10,Selection of subsets,Partial,Yes,pp. 3–6
+SCOPUS-577,12,Missing data,Not reported,Partial,pp. 5–6
+SCOPUS-577,15,Reference standard rationale,Partial,Yes,"pp. 3–4, 9"
+SCOPUS-577,16,Annotation source,Yes,Partial,p. 5
+SCOPUS-577,19,Partition assignment,Not applicable,Partial,"pp. 3, 5"
+SCOPUS-577,22,Model architecture,Partial,Yes,pp. 2–3
+SCOPUS-577,24,Initialization,Not reported,Partial,"pp. 2–3, 8"
+SCOPUS-577,29,Significance and uncertainty,Yes,Partial,pp. 5–7
+SCOPUS-577,32,Internal evaluation,Not applicable,Partial,p. 3
+SCOPUS-577,42,Protocol/technical details,Not reported,Yes,"pp. 3, 5–6, 9"
+SCOPUS-577,43,Resource availability statement,Yes,Partial,p. 9
+SCOPUS-584,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-584,4,Objectives,Yes,Partial,pp. 2–3
+SCOPUS-584,10,Selection of subsets,Yes,Partial,"pp. 1, 7, 9"
+SCOPUS-584,13,Image acquisition,Not reported,Partial,"pp. 2, 5–6"
+SCOPUS-584,16,Annotation source,Not reported,Partial,p. 6
+SCOPUS-584,21,Test sample size,Partial,Unclear,"pp. 1, 7, 12–14"
+SCOPUS-584,24,Initialization,Yes,Partial,pp. 8–9
+SCOPUS-584,25,Training and hyperparameters,Yes,Partial,"pp. 6, 8–9, 12"
+SCOPUS-584,31,Explainability (conditional),Not applicable,Partial,"pp. 1, 3, 16"
+SCOPUS-584,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 11–14
+SCOPUS-584,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-585,4,Objectives,Yes,Partial,p. 2
+SCOPUS-585,7,Data sources,Yes,Partial,p. 3
+SCOPUS-585,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-585,13,Image acquisition,Not reported,Partial,p. 3
+SCOPUS-585,16,Annotation source,Not reported,Partial,p. 3
+SCOPUS-585,19,Partition assignment,Partial,Unclear,pp. 7–9
+SCOPUS-585,22,Model architecture,Partial,Unclear,"pp. 3, 6–7"
+SCOPUS-585,25,Training and hyperparameters,Yes,Partial,pp. 5–7
+SCOPUS-585,26,Final model selection,Not reported,Partial,p. 9
+SCOPUS-585,28,Evaluation metrics,Yes,Partial,"pp. 8, 10"
+SCOPUS-594,9,Preprocessing,Not reported,Partial,p. 2
+SCOPUS-594,10,Selection of subsets,Partial,Yes,p. 3
+SCOPUS-594,11,De-identification,Not reported,Partial,p. 5
+SCOPUS-594,12,Missing data,Not reported,Yes,p. 3
+SCOPUS-594,15,Reference standard rationale,Partial,Yes,"pp. 2, 5"
+SCOPUS-594,19,Partition assignment,Not applicable,Yes,p. 2
+SCOPUS-594,25,Training and hyperparameters,Not applicable,Partial,p. 2
+SCOPUS-594,26,Final model selection,Not applicable,Partial,p. 2
+SCOPUS-594,32,Internal evaluation,Not applicable,Not reported,N/A
+SCOPUS-594,36,Case characteristics,Yes,Partial,p. 3
+WOS-056,6,Study goal,Unclear,Partial,"pp. 1–2, 6, 9"
+WOS-056,10,Selection of subsets,Not reported,Partial,"pp. 4–5, 9"
+WOS-056,14,Reference standard definition,Unclear,Partial,"pp. 4, 9"
+WOS-056,22,Model architecture,Yes,Partial,pp. 5–6
+WOS-056,27,Model combination (conditional),Yes,Partial,pp. 5–6
+WOS-056,28,Evaluation metrics,Yes,Partial,pp. 8–10
+WOS-056,38,Diagnostic accuracy and precision,Not reported,Unclear,"pp. 6, 9"
+WOS-056,40,Limitations,Yes,Partial,p. 10
+SCOPUS-355,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-355,10,Selection of subsets,Not reported,Partial,"pp. 4, 13"
+SCOPUS-355,41,Clinical implications,Partial,Yes,pp. 13–14
+SCOPUS-364,2,Informative abstract,Yes,Partial,p. 3
+SCOPUS-364,5,Temporal design,Partial,Yes,p. 4
+SCOPUS-364,8,Case selection,Yes,Partial,pp. 4–5
+SCOPUS-364,9,Preprocessing,Yes,Partial,p. 5
+SCOPUS-364,10,Selection of subsets,Partial,Yes,pp. 5–6
+SCOPUS-364,12,Missing data,Partial,Yes,pp. 5–7
+SCOPUS-364,15,Reference standard rationale,Partial,Yes,pp. 9–10
+SCOPUS-364,29,Significance and uncertainty,Yes,Partial,pp. 7–8
+SCOPUS-364,30,Robustness or sensitivity,Yes,Partial,"pp. 7–8, 10, 19"
+SCOPUS-364,32,Internal evaluation,Yes,Partial,"pp. 5, 7, 9–10"
+SCOPUS-364,35,Case counts,Yes,Partial,pp. 7–9
+SCOPUS-364,37,Performance and uncertainty,Yes,Partial,"pp. 7–9, 18–19"
+SCOPUS-364,42,Protocol/technical details,Not reported,Partial,pp. 14–19
+SCOPUS-375,27,Model combination (conditional),Yes,Not applicable,N/A
+SCOPUS-375,30,Robustness or sensitivity,Partial,Not reported,N/A
+SCOPUS-406,6,Study goal,Partial,Yes,"pp. 1, 9"
+SCOPUS-406,19,Partition assignment,Not reported,Partial,pp. 5–6
+SCOPUS-406,21,Test sample size,Partial,Not reported,N/A
+SCOPUS-406,24,Initialization,Not reported,Partial,p. 5
+SCOPUS-406,26,Final model selection,Partial,Not reported,N/A
+SCOPUS-406,35,Case counts,Partial,Not reported,N/A
+SCOPUS-406,40,Limitations,Partial,Not reported,N/A
+SCOPUS-440,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-440,10,Selection of subsets,Not reported,Partial,pp. 2–3
+SCOPUS-440,19,Partition assignment,Partial,Unclear,pp. 1–3
+SCOPUS-440,25,Training and hyperparameters,Not reported,Partial,p. 2
+SCOPUS-440,32,Internal evaluation,Partial,Unclear,pp. 2–4
+SCOPUS-440,35,Case counts,Partial,Unclear,pp. 1–3
+SCOPUS-440,40,Limitations,Partial,Not reported,N/A
+SCOPUS-461,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-461,7,Data sources,Yes,Partial,"pp. 7, 14–15, 22"
+SCOPUS-461,9,Preprocessing,Yes,Partial,"pp. 5–6, 14"
+SCOPUS-461,23,Software and versions,Partial,Yes,p. 21
+SCOPUS-461,30,Robustness or sensitivity,Not reported,Partial,"pp. 8, 15–16, 20"
+SCOPUS-461,33,External evaluation or justification,Partial,Not reported,N/A
+SCOPUS-461,39,Error analysis,Not reported,Partial,pp. 17–19
+SCOPUS-461,40,Limitations,Partial,Not reported,N/A
+SCOPUS-461,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-468,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-468,6,Study goal,Partial,Yes,"pp. 4–5, 8, 19"
+SCOPUS-468,9,Preprocessing,Yes,Partial,pp. 5–8
+SCOPUS-468,12,Missing data,Not reported,Partial,p. 5
+SCOPUS-468,16,Annotation source,Not reported,Partial,p. 5
+SCOPUS-468,23,Software and versions,Partial,Not reported,N/A
+SCOPUS-468,40,Limitations,Partial,Not reported,N/A
+SCOPUS-468,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-491,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-491,6,Study goal,Partial,Yes,"pp. 2–4, 8"
+SCOPUS-491,8,Case selection,Not reported,Partial,pp. 8–9
+SCOPUS-491,14,Reference standard definition,Partial,Yes,"pp. 2, 29"
+SCOPUS-491,15,Reference standard rationale,Not reported,Partial,"pp. 2, 30–31"
+SCOPUS-491,16,Annotation source,Not reported,Partial,pp. 8–9
+SCOPUS-491,25,Training and hyperparameters,Yes,Partial,pp. 16–24
+SCOPUS-491,30,Robustness or sensitivity,Not reported,Partial,pp. 24–29
+SCOPUS-491,40,Limitations,Yes,Partial,p. 30
+SCOPUS-491,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-566,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-566,6,Study goal,Partial,Yes,"pp. 2–3, p. 5"
+SCOPUS-566,10,Selection of subsets,Not reported,Partial,"pp. 6–13, p. 14"
+SCOPUS-566,17,Test labeling,Not reported,Partial,"pp. 6–13, p. 15"
+SCOPUS-566,22,Model architecture,Partial,Yes,pp. 8–13
+SCOPUS-566,23,Software and versions,Partial,Not reported,N/A
+SCOPUS-566,25,Training and hyperparameters,Yes,Partial,"pp. 10–11, p. 17"
+SCOPUS-566,28,Evaluation metrics,Partial,Yes,pp. 14–16
+SCOPUS-566,30,Robustness or sensitivity,Yes,Partial,"p. 14, p. 17"
+SCOPUS-566,33,External evaluation or justification,Yes,Not reported,p. 17
+SCOPUS-566,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 14–16
+SCOPUS-566,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-566,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-580,6,Study goal,Partial,Yes,"pp. 2, 9–10"
+SCOPUS-580,7,Data sources,Yes,Partial,pp. 2–3
+SCOPUS-580,8,Case selection,Not reported,Partial,p. 3
+SCOPUS-580,15,Reference standard rationale,Not reported,Partial,p. 3
+SCOPUS-580,16,Annotation source,Not reported,Partial,pp. 2–3
+SCOPUS-580,17,Test labeling,Not reported,Partial,pp. 2–3
+SCOPUS-580,26,Final model selection,Partial,Yes,"pp. 4–5, 8–9"
+SCOPUS-580,27,Model combination (conditional),Partial,Yes,pp. 8–9
+SCOPUS-580,30,Robustness or sensitivity,Not reported,Partial,"pp. 4–5, 8–9"
+SCOPUS-580,38,Diagnostic accuracy and precision,Not reported,Partial,"pp. 1, 5, 9"
+SCOPUS-580,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-583,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-583,6,Study goal,Partial,Yes,pp. 1–2
+SCOPUS-583,9,Preprocessing,Partial,Not reported,N/A
+SCOPUS-583,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-583,15,Reference standard rationale,Not reported,Partial,p. 2
+SCOPUS-583,28,Evaluation metrics,Partial,Yes,pp. 3–5
+SCOPUS-583,40,Limitations,Partial,Not reported,N/A
+SCOPUS-583,43,Resource availability statement,Partial,Not reported,N/A
+SCOPUS-242,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-242,4,Objectives,Partial,Yes,p. 3
+SCOPUS-242,28,Evaluation metrics,Partial,Yes,pp. 25–28
+SCOPUS-242,30,Robustness or sensitivity,Not reported,Partial,pp. 25–28
+SCOPUS-242,41,Clinical implications,Partial,Yes,pp. 26–29
+SCOPUS-242,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-258,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-258,4,Objectives,Partial,Yes,"pp. 1, 3"
+SCOPUS-258,30,Robustness or sensitivity,Not reported,Partial,pp. 5–7
+SCOPUS-258,43,Resource availability statement,Not reported,Partial,p. 4
+SCOPUS-270,6,Study goal,Partial,Yes,"pp. 1, 14"
+SCOPUS-270,14,Reference standard definition,Partial,Not reported,N/A
+SCOPUS-270,19,Partition assignment,Not reported,Partial,pp. 6–10
+SCOPUS-270,33,External evaluation or justification,Partial,Unclear,"pp. 1, 11–13, 15"
+SCOPUS-270,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 11–14
+SCOPUS-307,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-307,13,Image acquisition,Not reported,Partial,pp. 4–5
+SCOPUS-307,14,Reference standard definition,Partial,Yes,p. 5
+SCOPUS-307,15,Reference standard rationale,Not reported,Partial,p. 5
+SCOPUS-307,16,Annotation source,Partial,Not reported,N/A
+SCOPUS-307,24,Initialization,Partial,Not reported,N/A
+SCOPUS-307,27,Model combination (conditional),Yes,Not applicable,N/A
+SCOPUS-307,33,External evaluation or justification,Yes,Unclear,"pp. 5, 22–23"
+SCOPUS-307,39,Error analysis,Partial,Yes,"pp. 14, 19, 23"
+SCOPUS-307,41,Clinical implications,Partial,Yes,"pp. 1, 23–24"
+SCOPUS-307,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-400,6,Study goal,Partial,Yes,pp. 1–2
+SCOPUS-400,9,Preprocessing,Yes,Partial,"pp. 4, 6"
+SCOPUS-400,10,Selection of subsets,Not reported,Partial,p. 5
+SCOPUS-400,11,De-identification,Not reported,Partial,p. 11
+SCOPUS-400,12,Missing data,Not reported,Partial,p. 5
+SCOPUS-400,15,Reference standard rationale,Not reported,Partial,"pp. 5, 8"
+SCOPUS-400,17,Test labeling,Partial,Unclear,"pp. 5, 7"
+SCOPUS-400,28,Evaluation metrics,Partial,Yes,pp. 6–7
+SCOPUS-400,30,Robustness or sensitivity,Yes,Partial,pp. 7–9
+SCOPUS-400,39,Error analysis,Partial,Yes,pp. 7–8
+SCOPUS-400,41,Clinical implications,Partial,Yes,p. 8
+SCOPUS-400,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-415,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-415,4,Objectives,Yes,Partial,pp. 2–3
+SCOPUS-415,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-415,16,Annotation source,Not reported,Partial,p. 3
+SCOPUS-415,27,Model combination (conditional),Partial,Yes,"pp. 7, 13–14"
+SCOPUS-415,35,Case counts,Partial,Not reported,N/A
+SCOPUS-415,38,Diagnostic accuracy and precision,Yes,Partial,pp. 12–16
+SCOPUS-415,41,Clinical implications,Partial,Yes,"pp. 2, 15, 17"
+SCOPUS-415,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-442,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-442,6,Study goal,Partial,Yes,"pp. 1, 19"
+SCOPUS-442,12,Missing data,Not reported,Partial,pp. 7–12
+SCOPUS-442,14,Reference standard definition,Partial,Yes,pp. 1–2
+SCOPUS-442,24,Initialization,Yes,Partial,pp. 5–7
+SCOPUS-442,28,Evaluation metrics,Partial,Yes,pp. 13–18
+SCOPUS-442,30,Robustness or sensitivity,Yes,Partial,pp. 16–18
+SCOPUS-442,36,Case characteristics,Partial,Not reported,N/A
+SCOPUS-442,40,Limitations,Partial,Yes,p. 19
+SCOPUS-442,41,Clinical implications,Partial,Yes,p. 19
+SCOPUS-442,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-452,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-452,6,Study goal,Partial,Yes,pp. 1–3
+SCOPUS-452,7,Data sources,Yes,Partial,p. 4
+SCOPUS-452,9,Preprocessing,Yes,Partial,pp. 4–10
+SCOPUS-452,12,Missing data,Not reported,Partial,p. 4
+SCOPUS-452,17,Test labeling,Not reported,Partial,p. 4
+SCOPUS-452,22,Model architecture,Partial,Unclear,"pp. 8, 10"
+SCOPUS-452,23,Software and versions,Yes,Partial,p. 10
+SCOPUS-452,25,Training and hyperparameters,Partial,Unclear,"pp. 4, 10, 13"
+SCOPUS-452,27,Model combination (conditional),Partial,Yes,"pp. 2, 4, 15"
+SCOPUS-452,28,Evaluation metrics,Partial,Yes,"pp. 10–11, 15"
+SCOPUS-452,32,Internal evaluation,Unclear,Partial,"pp. 1, 10–11"
+SCOPUS-452,41,Clinical implications,Partial,Yes,pp. 1–3
+SCOPUS-470,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-470,6,Study goal,Partial,Yes,"pp. 1, 4"
+SCOPUS-470,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-470,14,Reference standard definition,Unclear,Partial,pp. 4–5
+SCOPUS-470,16,Annotation source,Not reported,Partial,p. 4
+SCOPUS-470,21,Test sample size,Unclear,Partial,"pp. 4–5, 14"
+SCOPUS-470,28,Evaluation metrics,Partial,Yes,p. 13
+SCOPUS-470,30,Robustness or sensitivity,Partial,Yes,pp. 11–14
+SCOPUS-470,32,Internal evaluation,Unclear,Partial,"pp. 4, 13–14"
+SCOPUS-470,35,Case counts,Unclear,Partial,"pp. 4, 14"
+SCOPUS-470,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 13–14
+SCOPUS-470,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-470,43,Resource availability statement,Not reported,Partial,p. 4
+SCOPUS-519,4,Objectives,Partial,Yes,p. 3
+SCOPUS-519,6,Study goal,Partial,Yes,pp. 1–3
+SCOPUS-519,7,Data sources,Partial,Yes,"pp. 7, 14"
+SCOPUS-519,22,Model architecture,Yes,Partial,"pp. 5–7, 11–12"
+SCOPUS-519,26,Final model selection,Not reported,Partial,pp. 11–12
+SCOPUS-519,27,Model combination (conditional),Partial,Not applicable,N/A
+SCOPUS-519,38,Diagnostic accuracy and precision,Not reported,Partial,pp. 8–13
+SCOPUS-519,40,Limitations,Partial,Not reported,N/A
+SCOPUS-519,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-547,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-547,7,Data sources,Yes,Partial,"pp. 4, 14, 16"
+SCOPUS-547,9,Preprocessing,Yes,Partial,p. 5
+SCOPUS-547,22,Model architecture,Yes,Partial,"pp. 5, 7, 14"
+SCOPUS-547,37,Performance and uncertainty,Yes,Partial,"pp. 10–12, 14"
+SCOPUS-547,39,Error analysis,Partial,Yes,"pp. 12, 14–15"
+SCOPUS-547,42,Protocol/technical details,Partial,Not reported,N/A
+SCOPUS-559,2,Informative abstract,Yes,Partial,p. 1
+SCOPUS-559,10,Selection of subsets,Partial,Not reported,N/A
+SCOPUS-559,32,Internal evaluation,Yes,Partial,"pp. 3, 7, 10–11"
+SCOPUS-559,37,Performance and uncertainty,Yes,Partial,"pp. 1, 10–11"
+SCOPUS-559,42,Protocol/technical details,Yes,Partial,"pp. 5, 12"
+SCOPUS-559,43,Resource availability statement,Yes,Partial,p. 12
