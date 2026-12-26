@@ -1,0 +1,26 @@
+﻿Stage,Criterion or record class,n
+Identification,Scopus,7404
+Identification,Web of Science,3095
+Identification,IEEE Xplore,2737
+Identification,Total identified,13236
+Before screening,Duplicates (EC1),4692
+Before screening,Outside publication period (EC4),902
+Before screening,Document type (EC2),4224
+Screening,Records screened,3418
+Screening exclusion,Outside title DR + DL scope,2307
+Screening exclusion,Date or language (EC4),68
+Screening exclusion,No eligible DR outcome (EC8),34
+Screening exclusion,Secondary/non-primary (EC2),32
+Screening exclusion,Modality (EC7),24
+Screening exclusion,DL not central (EC6),1
+Retrieval,Reports sought,952
+Not retrieved,EC3,226
+Eligibility,Reports assessed,726
+Full-text exclusion,No eligible DR-level outcome (EC8),50
+Full-text exclusion,Out-of-scope modality (EC7),30
+Full-text exclusion,Date or language (EC4),17
+Full-text exclusion,No usable validation / integrity issue (EC9),7
+Full-text exclusion,DR not separable (EC5),6
+Full-text exclusion,Secondary/commentary/retracted (EC2),4
+Full-text exclusion,DL not central (EC6),3
+Included,Final corpus,609

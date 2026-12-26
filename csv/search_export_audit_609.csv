@@ -1,0 +1,4 @@
+﻿Database,Export date evidence,Raw records,Files,Offline eligibility filters
+Scopus,"18 December 2026, BibTeX header",7404,1 BibTeX file,After deduplication: publication dates 1 Jan 2020-30 Aug 2026; original peer-reviewed article; English full text at eligibility; topical scope screening.
+Web of Science,"18 December 2026, saved BibTeX file metadata",3095,4 BibTeX files (1000/1000/1000/95),"Same post-deduplication date, document type, language and topical scope criteria."
+IEEE Xplore,"18 December 2026, dated CSV filenames",2737,"19 CSV files, file names dated 18 December 2026","Same post-deduplication date, document type, language and topical scope criteria."

@@ -1,0 +1,45 @@
+﻿Item,Topic,Yes,Partial,Not reported,Not applicable,Unclear,Applicable
+1,Identification of AI,606,3,0,0,0,609
+2,Informative abstract,24,585,0,0,0,609
+3,Clinical background,608,1,0,0,0,609
+4,Objectives,508,100,1,0,0,609
+5,Temporal design,48,2,558,0,1,609
+6,Study goal,511,97,0,0,1,609
+7,Data sources,172,423,4,0,10,609
+8,Case selection,24,216,366,0,3,609
+9,Preprocessing,80,478,47,0,4,609
+10,Selection of subsets,66,358,183,0,2,609
+11,De-identification,21,39,548,0,1,609
+12,Missing data,16,68,524,0,1,609
+13,Image acquisition,18,293,297,0,1,609
+14,Reference standard definition,155,421,22,0,11,609
+15,Reference standard rationale,23,145,440,0,1,609
+16,Annotation source,18,238,351,0,2,609
+17,Test labeling,33,98,476,0,2,609
+18,Annotation variability,12,48,548,0,1,609
+19,Partition assignment,28,486,62,0,33,609
+20,Independence unit,38,108,461,0,2,609
+21,Test sample size,6,480,118,0,5,609
+22,Model architecture,161,414,6,0,28,609
+23,Software and versions,61,327,217,0,4,609
+24,Initialization,57,332,214,0,6,609
+25,Training and hyperparameters,31,526,45,0,7,609
+26,Final model selection,54,280,273,0,2,609
+27,Model combination (conditional),65,100,1,437,6,172
+28,Evaluation metrics,266,342,0,0,1,609
+29,Significance and uncertainty,9,166,432,0,2,609
+30,Robustness or sensitivity,115,353,140,0,1,609
+31,Explainability (conditional),7,152,1,447,2,162
+32,Internal evaluation,27,555,19,0,8,609
+33,External evaluation or justification,82,35,477,0,15,609
+34,Trial registration (conditional),2,0,0,607,0,2
+35,Case counts,29,503,67,0,10,609
+36,Case characteristics,9,77,522,0,1,609
+37,Performance and uncertainty,22,570,2,0,15,609
+38,Diagnostic accuracy and precision,0,598,1,0,10,609
+39,Error analysis,96,357,153,0,3,609
+40,Limitations,174,286,147,0,2,609
+41,Clinical implications,244,351,12,0,2,609
+42,Protocol/technical details,25,53,530,0,1,609
+43,Resource availability statement,5,418,181,0,5,609
+44,Funding and role,178,206,219,0,6,609
